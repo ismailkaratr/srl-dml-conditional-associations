@@ -1,0 +1,14 @@
+# Tested environment for full reproducibility.
+# Python 3.14.4 on macOS (arm64).
+# Pin exact minor versions to reproduce the results in code/results/ bit-for-bit.
+
+pandas==3.0.2
+numpy==2.4.4
+scikit-learn==1.6.1
+econml==0.16.0
+statsmodels==0.14.6
+matplotlib==3.10.9
+pyarrow==24.0.0
+openpyxl==3.1.5
+tqdm==4.67.3
+scipy==1.17.1

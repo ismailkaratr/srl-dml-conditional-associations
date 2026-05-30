@@ -1,0 +1,189 @@
+{
+  "framework": "Self-Regulated Learning (Pintrich 1991, Zimmerman 2008) \u2014 6-dimension scheme",
+  "rationale": "Time Management is decomposed into Activity Spread, Regularity, and Homepage Behaviour to address composition asymmetry (R1 of reviewer report).",
+  "families": {
+    "EFFORT_REGULATION": [
+      "TOTAL NUMBER OF SESSIONS",
+      "TOTAL SESSIONS DURATION"
+    ],
+    "COGNITIVE_ENGAGEMENT": [
+      "MEDIAN SESSION DURATION",
+      "MEDIAN NUMBER OF ACTIONS PER SESSION"
+    ],
+    "ACTIVITY_SPREAD": [
+      "PROPORTION OF ACTIVE WEEKS",
+      "PROPORTION OF ACTIVE DAYS",
+      "MEDIAN NUMBER OF ACTIVE DAYS PER WEEK",
+      "MEDIAN DIFF. BETWEEN ACTIVE DAYS",
+      "PROPORTION OF ACTIVE DAYS: COURSE MATERIAL",
+      "PROPORTION OF ACTIVE WEEKS: COURSE MATERIAL"
+    ],
+    "REGULARITY": [
+      "CONSTANCY_CLICKS",
+      "CONSTANCY_SESSION_LENGTH",
+      "PROPORTION OF WEEKS WITH FIRST-DAY ACTIVITY",
+      "PROPORTION OF FIRST-DAY-OF-WEEK ACTIVITY",
+      "CONSTANCY_CLICKS_COURSE_LECTURE_DAILY",
+      "CONSTANCY_CLICKS_COURSE_LECTURE_WEEKLY",
+      "UNIFORMITY_SESSIONS",
+      "BINGEING_SESSIONS",
+      "REGULARITY_SESSIONS"
+    ],
+    "HOMEPAGE_BEHAVIOUR": [
+      "PROPORTION OF ACTIVE DAYS: COURSE MAIN PAGE",
+      "PROPORTION OF ACTIVE WEEKS: COURSE MAIN PAGE",
+      "CONSTANCY OF CLICKS: COURSE MAIN PAGE DAILY",
+      "CONSTANCY OF CLICKS: COURSE MAIN PAGE WEEKLY"
+    ],
+    "HELP_SEEKING": [
+      "PROPORTION OF POSTS READ",
+      "TOTAL NUMBER OF CREATED POSTS"
+    ]
+  },
+  "inverted_features": [
+    "BINGEING_SESSIONS",
+    "MEDIAN DIFF. BETWEEN ACTIVE DAYS"
+  ],
+  "diagnostics": {
+    "EFFORT_REGULATION": {
+      "n_features": 2,
+      "avg_abs_corr": 0.36401988495637916,
+      "cronbach_alpha": 0.5337457158375958,
+      "pc1_explained_variance": 0.6820099424781894,
+      "pc2_explained_variance": 0.31799005752181064,
+      "features": [
+        "TOTAL NUMBER OF SESSIONS",
+        "TOTAL SESSIONS DURATION"
+      ]
+    },
+    "COGNITIVE_ENGAGEMENT": {
+      "n_features": 2,
+      "avg_abs_corr": 0.37495240685723963,
+      "cronbach_alpha": 0.5454041972467647,
+      "pc1_explained_variance": 0.6874762034286199,
+      "pc2_explained_variance": 0.31252379657138013,
+      "features": [
+        "MEDIAN SESSION DURATION",
+        "MEDIAN NUMBER OF ACTIONS PER SESSION"
+      ]
+    },
+    "ACTIVITY_SPREAD": {
+      "n_features": 6,
+      "avg_abs_corr": 0.6353005067614023,
+      "cronbach_alpha": 0.9126782540447396,
+      "pc1_explained_variance": 0.7272889159270322,
+      "pc2_explained_variance": 0.1467096110534276,
+      "features": [
+        "PROPORTION OF ACTIVE WEEKS",
+        "PROPORTION OF ACTIVE DAYS",
+        "MEDIAN NUMBER OF ACTIVE DAYS PER WEEK",
+        "MEDIAN DIFF. BETWEEN ACTIVE DAYS",
+        "PROPORTION OF ACTIVE DAYS: COURSE MATERIAL",
+        "PROPORTION OF ACTIVE WEEKS: COURSE MATERIAL"
+      ]
+    },
+    "REGULARITY": {
+      "n_features": 9,
+      "avg_abs_corr": 0.44718277952210517,
+      "cronbach_alpha": 0.8761516136246336,
+      "pc1_explained_variance": 0.5727633563193807,
+      "pc2_explained_variance": 0.13314483005847644,
+      "features": [
+        "CONSTANCY_CLICKS",
+        "CONSTANCY_SESSION_LENGTH",
+        "PROPORTION OF WEEKS WITH FIRST-DAY ACTIVITY",
+        "PROPORTION OF FIRST-DAY-OF-WEEK ACTIVITY",
+        "CONSTANCY_CLICKS_COURSE_LECTURE_DAILY",
+        "CONSTANCY_CLICKS_COURSE_LECTURE_WEEKLY",
+        "UNIFORMITY_SESSIONS",
+        "BINGEING_SESSIONS",
+        "REGULARITY_SESSIONS"
+      ]
+    },
+    "HOMEPAGE_BEHAVIOUR": {
+      "n_features": 4,
+      "avg_abs_corr": 0.8421603684251598,
+      "cronbach_alpha": 0.9552416057642505,
+      "pc1_explained_variance": 0.8830435137165258,
+      "pc2_explained_variance": 0.08489572513508098,
+      "features": [
+        "PROPORTION OF ACTIVE DAYS: COURSE MAIN PAGE",
+        "PROPORTION OF ACTIVE WEEKS: COURSE MAIN PAGE",
+        "CONSTANCY OF CLICKS: COURSE MAIN PAGE DAILY",
+        "CONSTANCY OF CLICKS: COURSE MAIN PAGE WEEKLY"
+      ]
+    },
+    "HELP_SEEKING": {
+      "n_features": 2,
+      "avg_abs_corr": 0.2856551121656792,
+      "cronbach_alpha": 0.44437284846088154,
+      "pc1_explained_variance": 0.6428275560828393,
+      "pc2_explained_variance": 0.35717244391716074,
+      "features": [
+        "PROPORTION OF POSTS READ",
+        "TOTAL NUMBER OF CREATED POSTS"
+      ]
+    }
+  },
+  "inter_family_correlation": {
+    "FAM_EFFORT_REGULATION": {
+      "FAM_EFFORT_REGULATION": 1.0,
+      "FAM_COGNITIVE_ENGAGEMENT": -0.038,
+      "FAM_ACTIVITY_SPREAD": 0.739,
+      "FAM_REGULARITY": 0.631,
+      "FAM_HOMEPAGE_BEHAVIOUR": 0.702,
+      "FAM_HELP_SEEKING": 0.31
+    },
+    "FAM_COGNITIVE_ENGAGEMENT": {
+      "FAM_EFFORT_REGULATION": -0.038,
+      "FAM_COGNITIVE_ENGAGEMENT": 1.0,
+      "FAM_ACTIVITY_SPREAD": -0.165,
+      "FAM_REGULARITY": -0.149,
+      "FAM_HOMEPAGE_BEHAVIOUR": -0.174,
+      "FAM_HELP_SEEKING": 0.023
+    },
+    "FAM_ACTIVITY_SPREAD": {
+      "FAM_EFFORT_REGULATION": 0.739,
+      "FAM_COGNITIVE_ENGAGEMENT": -0.165,
+      "FAM_ACTIVITY_SPREAD": 1.0,
+      "FAM_REGULARITY": 0.911,
+      "FAM_HOMEPAGE_BEHAVIOUR": 0.941,
+      "FAM_HELP_SEEKING": 0.281
+    },
+    "FAM_REGULARITY": {
+      "FAM_EFFORT_REGULATION": 0.631,
+      "FAM_COGNITIVE_ENGAGEMENT": -0.149,
+      "FAM_ACTIVITY_SPREAD": 0.911,
+      "FAM_REGULARITY": 1.0,
+      "FAM_HOMEPAGE_BEHAVIOUR": 0.927,
+      "FAM_HELP_SEEKING": 0.231
+    },
+    "FAM_HOMEPAGE_BEHAVIOUR": {
+      "FAM_EFFORT_REGULATION": 0.702,
+      "FAM_COGNITIVE_ENGAGEMENT": -0.174,
+      "FAM_ACTIVITY_SPREAD": 0.941,
+      "FAM_REGULARITY": 0.927,
+      "FAM_HOMEPAGE_BEHAVIOUR": 1.0,
+      "FAM_HELP_SEEKING": 0.243
+    },
+    "FAM_HELP_SEEKING": {
+      "FAM_EFFORT_REGULATION": 0.31,
+      "FAM_COGNITIVE_ENGAGEMENT": 0.023,
+      "FAM_ACTIVITY_SPREAD": 0.281,
+      "FAM_REGULARITY": 0.231,
+      "FAM_HOMEPAGE_BEHAVIOUR": 0.243,
+      "FAM_HELP_SEEKING": 1.0
+    }
+  },
+  "family_outcome_correlation": {
+    "FAM_EFFORT_REGULATION": 0.3734109354505234,
+    "FAM_COGNITIVE_ENGAGEMENT": 0.03762197197655321,
+    "FAM_ACTIVITY_SPREAD": 0.40308410335749134,
+    "FAM_REGULARITY": 0.3632042710294894,
+    "FAM_HOMEPAGE_BEHAVIOUR": 0.3634594760436822,
+    "FAM_HELP_SEEKING": 0.22536061888595707
+  },
+  "n_rows": 4292,
+  "n_students": 940,
+  "n_cohorts": 6
+}
